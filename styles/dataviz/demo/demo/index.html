@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Data-Viz Demo</title>
+<style>
+body { margin: 0; background: #111; display: flex; justify-content: center; align-items: center; height: 100vh; }
+canvas { background: #0a0a0a; border: 1px solid #333; }
+</style>
+</head>
+<body>
+<canvas id="c" width="960" height="540"></canvas>
+<script>
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+let t = 0;
+
+function draw() {
+  ctx.fillStyle = '#0a0a0a';
+  ctx.fillRect(0, 0, 960, 540);
+
+  // Animated bars
+  for (let i = 0; i < 8; i++) {
+    const h = 80 + Math.sin(t * 0.05 + i * 0.6) * 60;
+    const x = 120 + i * 90;
+    const y = 400 - h;
+    ctx.fillStyle = `hsl(${180 + i * 15}, 70%, 55%)`;
+    ctx.fillRect(x, y, 50, h);
+  }
+
+  // Title
+  ctx.fillStyle = '#eee';
+  ctx.font = '28px system-ui';
+  ctx.fillText('Data-Viz Explainer', 320, 80);
+
+  t++;
+  requestAnimationFrame(draw);
+}
+draw();
+</script>
+</body>
+</html>

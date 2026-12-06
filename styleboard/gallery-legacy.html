@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cinematic Studio — Style Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; margin: 0; background: #0f0f0f; color: #eee; }
+header { padding: 2rem; background: #1a1a1a; border-bottom: 1px solid #333; position: sticky; top: 0; z-index: 10; }
+h1 { margin: 0 0 0.5rem; }
+.filters { margin: 1rem 0; }
+.filters button { background: #333; color: #eee; border: none; padding: 0.4rem 0.8rem; margin-right: 0.5rem; border-radius: 4px; cursor: pointer; }
+.filters button.active { background: #6cf; color: #000; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; padding: 2rem; }
+.card { background: #1a1a1a; border-radius: 10px; overflow: hidden; border: 1px solid #333; }
+.card img { width: 100%; height: 160px; object-fit: cover; background: #222; }
+.card-body { padding: 1rem; }
+.card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+.card p { margin: 0 0 0.8rem; font-size: 0.85rem; color: #aaa; }
+.card a { color: #6cf; text-decoration: none; font-size: 0.9rem; }
+.cat { font-size: 0.7rem; color: #888; text-transform: uppercase; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Cinematic Studio Gallery</h1>
+  <p>57 code-first styles · Reference-locked photoreal + stylized</p>
+  <div class="filters">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="photoreal">Photoreal</button>
+    <button data-filter="stylized">Stylized</button>
+  </div>
+</header>
+<div class="grid" id="grid">
+
+  <div class="card" data-cat="stylized">
+    <img src="art-nouveau/demo.jpg" alt="Art Nouveau" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Art Nouveau</h3>
+      <p>Code-first style</p>
+      <a href="art-nouveau/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="assembly/demo.jpg" alt="Assembly" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Assembly</h3>
+      <p>Code-first style</p>
+      <a href="assembly/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="before-after/demo.jpg" alt="Before After" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Before After</h3>
+      <p>Code-first style</p>
+      <a href="before-after/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="blueprint-tech/demo.jpg" alt="Blueprint Tech" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Blueprint Tech</h3>
+      <p>Code-first style</p>
+      <a href="blueprint-tech/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="brutalist/demo.jpg" alt="Brutalist" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Brutalist</h3>
+      <p>Code-first style</p>
+      <a href="brutalist/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="calligraphic/demo.jpg" alt="Calligraphic" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Calligraphic</h3>
+      <p>Code-first style</p>
+      <a href="calligraphic/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="charcoal/demo.jpg" alt="Charcoal" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Charcoal</h3>
+      <p>Code-first style</p>
+      <a href="charcoal/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="circuit-trace/demo.jpg" alt="Circuit Trace" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Circuit Trace</h3>
+      <p>Code-first style</p>
+      <a href="circuit-trace/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="claymation/demo.jpg" alt="Claymation" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Claymation</h3>
+      <p>Code-first style</p>
+      <a href="claymation/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="comic-panel/demo.jpg" alt="Comic Panel" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Comic Panel</h3>
+      <p>Code-first style</p>
+      <a href="comic-panel/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="cyber-grid/demo.jpg" alt="Cyber Grid" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Cyber Grid</h3>
+      <p>Code-first style</p>
+      <a href="cyber-grid/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="dataviz/demo.jpg" alt="Dataviz" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Dataviz</h3>
+      <p>Code-first style</p>
+      <a href="dataviz/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="exploded-view/demo.jpg" alt="Exploded View" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Exploded View</h3>
+      <p>Code-first style</p>
+      <a href="exploded-view/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="fashion-runway/demo.jpg" alt="Fashion Runway" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Fashion Runway</h3>
+      <p>Code-first style</p>
+      <a href="fashion-runway/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="fitcheck/demo.jpg" alt="Fitcheck" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Fitcheck</h3>
+      <p>Code-first style</p>
+      <a href="fitcheck/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="fresco/demo.jpg" alt="Fresco" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Fresco</h3>
+      <p>Code-first style</p>
+      <a href="fresco/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="glitch-art/demo.jpg" alt="Glitch Art" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Glitch Art</h3>
+      <p>Code-first style</p>
+      <a href="glitch-art/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="gouache/demo.jpg" alt="Gouache" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Gouache</h3>
+      <p>Code-first style</p>
+      <a href="gouache/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="halftone/demo.jpg" alt="Halftone" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Halftone</h3>
+      <p>Code-first style</p>
+      <a href="halftone/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="handwritten/demo.jpg" alt="Handwritten" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Handwritten</h3>
+      <p>Code-first style</p>
+      <a href="handwritten/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="hologram/demo.jpg" alt="Hologram" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Hologram</h3>
+      <p>Code-first style</p>
+      <a href="hologram/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="infographic/demo.jpg" alt="Infographic" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Infographic</h3>
+      <p>Code-first style</p>
+      <a href="infographic/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="infrared/demo.jpg" alt="Infrared" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Infrared</h3>
+      <p>Code-first style</p>
+      <a href="infrared/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="ink-wash/demo.jpg" alt="Ink Wash" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Ink Wash</h3>
+      <p>Code-first style</p>
+      <a href="ink-wash/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="isometric/demo.jpg" alt="Isometric" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Isometric</h3>
+      <p>Code-first style</p>
+      <a href="isometric/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="letterpress/demo.jpg" alt="Letterpress" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Letterpress</h3>
+      <p>Code-first style</p>
+      <a href="letterpress/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="lifestyle/demo.jpg" alt="Lifestyle" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Lifestyle</h3>
+      <p>Code-first style</p>
+      <a href="lifestyle/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="lifestyle-cinematic/demo.jpg" alt="Lifestyle Cinematic" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Lifestyle Cinematic</h3>
+      <p>Code-first style</p>
+      <a href="lifestyle-cinematic/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="low-poly/demo.jpg" alt="Low Poly" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Low Poly</h3>
+      <p>Code-first style</p>
+      <a href="low-poly/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="manga-line/demo.jpg" alt="Manga Line" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Manga Line</h3>
+      <p>Code-first style</p>
+      <a href="manga-line/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="mosaic/demo.jpg" alt="Mosaic" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Mosaic</h3>
+      <p>Code-first style</p>
+      <a href="mosaic/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="narrative/demo.jpg" alt="Narrative" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Narrative</h3>
+      <p>Code-first style</p>
+      <a href="narrative/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="neon-noir/demo.jpg" alt="Neon Noir" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Neon Noir</h3>
+      <p>Code-first style</p>
+      <a href="neon-noir/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="night-vision/demo.jpg" alt="Night Vision" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Night Vision</h3>
+      <p>Code-first style</p>
+      <a href="night-vision/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="oil-pastel/demo.jpg" alt="Oil Pastel" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Oil Pastel</h3>
+      <p>Code-first style</p>
+      <a href="oil-pastel/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="origami/demo.jpg" alt="Origami" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Origami</h3>
+      <p>Code-first style</p>
+      <a href="origami/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="painting/demo.jpg" alt="Painting" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Painting</h3>
+      <p>Code-first style</p>
+      <a href="painting/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="paper-cut/demo.jpg" alt="Paper Cut" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Paper Cut</h3>
+      <p>Code-first style</p>
+      <a href="paper-cut/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="pencil-sketch/demo.jpg" alt="Pencil Sketch" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Pencil Sketch</h3>
+      <p>Code-first style</p>
+      <a href="pencil-sketch/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="pixel/demo.jpg" alt="Pixel" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Pixel</h3>
+      <p>Code-first style</p>
+      <a href="pixel/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="pop-art/demo.jpg" alt="Pop Art" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Pop Art</h3>
+      <p>Code-first style</p>
+      <a href="pop-art/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="process/demo.jpg" alt="Process" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Process</h3>
+      <p>Code-first style</p>
+      <a href="process/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="product/demo.jpg" alt="Product" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Product</h3>
+      <p>Code-first style</p>
+      <a href="product/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="product-macro/demo.jpg" alt="Product Macro" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Product Macro</h3>
+      <p>Code-first style</p>
+      <a href="product-macro/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="risograph/demo.jpg" alt="Risograph" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Risograph</h3>
+      <p>Code-first style</p>
+      <a href="risograph/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="satellite/demo.jpg" alt="Satellite" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Satellite</h3>
+      <p>Code-first style</p>
+      <a href="satellite/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="screen-print/demo.jpg" alt="Screen Print" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Screen Print</h3>
+      <p>Code-first style</p>
+      <a href="screen-print/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="stained-glass/demo.jpg" alt="Stained Glass" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Stained Glass</h3>
+      <p>Code-first style</p>
+      <a href="stained-glass/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="stop-motion/demo.jpg" alt="Stop Motion" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Stop Motion</h3>
+      <p>Code-first style</p>
+      <a href="stop-motion/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="thermal-vision/demo.jpg" alt="Thermal Vision" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Thermal Vision</h3>
+      <p>Code-first style</p>
+      <a href="thermal-vision/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="timeline/demo.jpg" alt="Timeline" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Timeline</h3>
+      <p>Code-first style</p>
+      <a href="timeline/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="typewriter/demo.jpg" alt="Typewriter" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Typewriter</h3>
+      <p>Code-first style</p>
+      <a href="typewriter/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="ultraviolet/demo.jpg" alt="Ultraviolet" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Ultraviolet</h3>
+      <p>Code-first style</p>
+      <a href="ultraviolet/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="photoreal">
+    <img src="unboxing/demo.jpg" alt="Unboxing" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Photoreal</div>
+      <h3>Unboxing</h3>
+      <p>Code-first style</p>
+      <a href="unboxing/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="vaporwave/demo.jpg" alt="Vaporwave" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Vaporwave</h3>
+      <p>Code-first style</p>
+      <a href="vaporwave/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="watercolor-soft/demo.jpg" alt="Watercolor Soft" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Watercolor Soft</h3>
+      <p>Code-first style</p>
+      <a href="watercolor-soft/">View style →</a>
+    </div>
+  </div>
+  <div class="card" data-cat="stylized">
+    <img src="xray/demo.jpg" alt="Xray" onerror="this.style.background='#222'">
+    <div class="card-body">
+      <div class="cat">Stylized</div>
+      <h3>Xray</h3>
+      <p>Code-first style</p>
+      <a href="xray/">View style →</a>
+    </div>
+  </div>
+</div>
+<script>
+document.querySelectorAll('.filters button').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.card').forEach(c => {
+      c.style.display = (f === 'all' || c.dataset.cat === f) ? '' : 'none';
+    });
+  };
+});
+</script>
+</body>
+</html>
